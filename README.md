@@ -17,6 +17,24 @@ See [docs/packages.md](https://github.com/binx-lang/compiler/blob/main/docs/pack
 
 For each package: its name, repository, a one-line description, its versions and its license. Listing a package here won't be required to use it; the index is only for discovery.
 
+## When each version was first seen
+
+[`seen.json`](seen.json) says on which day each version of BinX's own packages was first seen, and which commit it was:
+
+```json
+"github.com/binx-packages/money": {
+  "v1.2.0": "2027-01-10 74c26729b1f0c3d5e8a6b7c8d9e0f1a2b3c4d5e6"
+}
+```
+
+`binx add` and `binx update` read it. A new version [waits 7 days](https://github.com/binx-lang/compiler/blob/main/docs/packages.md#new-versions-wait) before they take it, so that a hijacked one is found out first. To have it at once, ask for it by its number: `binx add github.com/binx-packages/money@1.2.0`.
+
+- **The day is when the list saw the version**, not a date its author wrote, which can be made up.
+- **A day never changes.** Only a version that was moved to other code counts as new again, and then the daily job ends red, so that somebody looks.
+- [A job on GitHub](.github/workflows/seen.yml) adds what's new once a day ([`tools/seen.py`](tools/seen.py)). It may write in this repository, and nowhere else. The list holds public facts about packages, and nothing about who uses them.
+
+A company can keep a list of its own: `BINX_SEEN_URL` is its address, or a file.
+
 ## Security advisories
 
 [`advisories.json`](advisories.json) lists known security problems in BinX packages. `binx audit` reads it, and checks every package in a project's `binx.lock`, including the packages that come through other packages:

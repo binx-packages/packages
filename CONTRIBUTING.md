@@ -10,6 +10,8 @@ Questions and open-ended ideas go to the [discussions board](https://github.com/
 
 Changes to the index itself: keep entries in alphabetical order, one per package.
 
+`seen.json` is written by a job, once a day: please don't change it by hand. After a change to `tools/`, run `python3 -m unittest discover tools`.
+
 For anything bigger than a fix, open an issue first. One pull request per change.
 
 Everything else (how to behave, what makes a good change) is in the [BinX contributing guide](https://github.com/binx-lang/compiler/blob/main/CONTRIBUTING.md).

@@ -1,0 +1,54 @@
+# Once a day: writes down the versions that are new, in seen.json (see the README).
+name: First seen
+
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/**", ".github/workflows/seen.yml"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seen-${{ github.ref }}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - run: python3 -m unittest discover tools
+      - run: python3 tools/seen.py --check
+
+  look:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # to add to seen.json, in this repository only
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - id: look
+        run: python3 tools/seen.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        continue-on-error: true
+      - name: Keep what was found
+        run: |
+          python3 tools/seen.py --check
+          git add seen.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Versions first seen on $(date -u +%F)"
+          git push
+      # Red, so that somebody looks: a version moved to other code, or a repository
+      # that can't be reached. The lines are in the step above.
+      - if: steps.look.outcome == 'failure'
+        run: exit 1
