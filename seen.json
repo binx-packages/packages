@@ -194,6 +194,9 @@
       "v0.3.0": "2026-12-29 b114ddbd905303e0d7e95eddfb23c4d96e551791",
       "v0.3.1": "2026-12-29 2c041cb121d62aed7ab9489aeb62e45019191032"
     },
+    "github.com/binx-packages/openapi": {
+      "v0.1.0": "2026-12-29 a535947d4aba6eafa2400a01821b4f3135528b7a"
+    },
     "github.com/binx-packages/otp": {
       "v0.1.0": "2026-12-29 b4b1df7752e103e3aa16d61af3a5da8baf228e1c"
     },
