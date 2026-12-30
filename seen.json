@@ -1,7 +1,8 @@
 {
   "seen": {
     "github.com/binx-packages/aws": {
-      "v0.1.0": "2026-12-29 7edb7b5fffce396c78ff71a1614fe24cc3c9dd09"
+      "v0.1.0": "2026-12-29 7edb7b5fffce396c78ff71a1614fe24cc3c9dd09",
+      "v0.1.1": "2026-12-30 a7e739c49ceaae1b9b3d1778e9999f2557f45f62"
     },
     "github.com/binx-packages/beanstalkd": {
       "v0.1.0": "2026-12-29 ebf1a73b72fef3d5895de15df7ac3313c6f79894"
@@ -54,12 +55,19 @@
       "v0.1.0": "2026-12-29 2f0b44b01cde9c73a08a781252a3c41fc69a22c9",
       "v0.2.0": "2026-12-29 fe5ef69b5d0c742473d01d477830fa55a8396574"
     },
+    "github.com/binx-packages/docker": {
+      "v0.1.0": "2026-12-30 8d781c1788e38218bfa125b2952849730aee334a"
+    },
     "github.com/binx-packages/encoding": {
       "v0.1.0": "2026-12-29 d08ddbd69c29a0c984dcc10756dca822dc0c8527"
     },
     "github.com/binx-packages/files": {
       "v0.1.0": "2026-12-29 9821bd93567caefe683c52edaa621633a0a46403",
       "v0.1.1": "2026-12-29 ad96c5c0c7d46fae86bede349f710e2541520563"
+    },
+    "github.com/binx-packages/gcp": {
+      "v0.1.0": "2026-12-30 cedaf07f0eaa923b321f06d135c778596fbd80ac",
+      "v0.1.1": "2026-12-30 0f381ee35a2f5d86c830b890da2592e69a4e150b"
     },
     "github.com/binx-packages/geo": {
       "v0.1.0": "2026-12-29 74a38003058f91eee47c3964f781a8a8634300e7"
@@ -129,12 +137,17 @@
     },
     "github.com/binx-packages/jwt": {
       "v0.1.0": "2026-12-29 14cc73521f61acae5d296341a894c10a07f578a0",
-      "v0.2.0": "2026-12-29 c67e3d348dc74f6f10d84d6785ea57346d073bcf"
+      "v0.2.0": "2026-12-29 c67e3d348dc74f6f10d84d6785ea57346d073bcf",
+      "v0.2.1": "2026-12-30 11bf685420a52cf617494a7af398c75ee4d9f837"
     },
     "github.com/binx-packages/kafka": {
       "v0.1.0": "2026-12-29 a0482632e43057c47e4350eebab93fe8c3dc9479",
       "v0.2.0": "2026-12-29 6eb718796b88dd228441ff1b72e698b23420d274",
       "v0.3.0": "2026-12-29 07681e7d7a246cad464a9d1a4363368cd4b0943e"
+    },
+    "github.com/binx-packages/kubernetes": {
+      "v0.1.0": "2026-12-30 17c332fd1f15fc1e7845bf80d1af8d8f04166c1b",
+      "v0.1.1": "2026-12-30 904bd096dddb82ac91b7cc6c8b986a0dbc77dd3b"
     },
     "github.com/binx-packages/limit": {
       "v0.1.0": "2026-12-29 33a09a2769e593ed5d355d6711dd47e6c1a02eb0"
@@ -168,6 +181,9 @@
       "v0.1.0": "2026-12-29 d376be57ed7ed28728ee4258b5a15f268319db45",
       "v0.1.1": "2026-12-29 8951c0fcf1bf2cc3ef984f68cc1a73c53da6477a"
     },
+    "github.com/binx-packages/mongodb": {
+      "v0.1.0": "2026-12-30 648953a69100f5b8700d8c638e052245a0e6ecf6"
+    },
     "github.com/binx-packages/msgpack": {
       "v0.1.0": "2026-12-29 048cd8f7d94fc2c4389ea069d321855989d8e35c",
       "v0.2.0": "2026-12-29 66286afacde5be47b368797dd37fc386f0113b82"
@@ -195,7 +211,8 @@
       "v0.3.1": "2026-12-29 2c041cb121d62aed7ab9489aeb62e45019191032"
     },
     "github.com/binx-packages/openapi": {
-      "v0.1.0": "2026-12-29 a535947d4aba6eafa2400a01821b4f3135528b7a"
+      "v0.1.0": "2026-12-29 a535947d4aba6eafa2400a01821b4f3135528b7a",
+      "v0.1.1": "2026-12-30 83d8d5fbb3f57927bd4d00919c7cf7c8f1a20f7a"
     },
     "github.com/binx-packages/otp": {
       "v0.1.0": "2026-12-29 b4b1df7752e103e3aa16d61af3a5da8baf228e1c"
@@ -220,7 +237,8 @@
       "v0.1.1": "2026-12-29 34d42014f1388af95828c79f12f191d836aa72db",
       "v0.2.0": "2026-12-29 588ef2511ba2b59c33fc2e461a8bb38a13bc913d",
       "v0.3.0": "2026-12-29 e61ed76339919f3bc7052984d5a126317bd3a78d",
-      "v0.3.1": "2026-12-29 45471f3c98462c7dcc24e67757df0b1771a095dc"
+      "v0.3.1": "2026-12-29 45471f3c98462c7dcc24e67757df0b1771a095dc",
+      "v0.3.2": "2026-12-30 6f6100a4cd91ae5a445be48b806b680b7932a1e1"
     },
     "github.com/binx-packages/queue-beanstalkd": {
       "v0.1.0": "2026-12-29 7c70ebe035b17e1aa0ee96e1eb740e26a9afea5d",
@@ -231,7 +249,8 @@
       "v0.1.0": "2026-12-29 e85bb929f0414530657be3dd2ba500d882c37761",
       "v0.1.1": "2026-12-29 b6105cd1cbb5f641aa32f13ec5aacb3cdf705c18",
       "v0.2.0": "2026-12-29 4684352c9f24d374936a1212ed93f4dac2e45577",
-      "v0.3.0": "2026-12-29 7b983fee448ed6aeae8d93f3aa3cf8e0d5cf1782"
+      "v0.3.0": "2026-12-29 7b983fee448ed6aeae8d93f3aa3cf8e0d5cf1782",
+      "v0.3.1": "2026-12-30 d951505f5ad7c52a7bc4ade51cb8a9d44b6d2289"
     },
     "github.com/binx-packages/queue-nats": {
       "v0.1.0": "2026-12-29 bb81be77980ef8dc136cccf5592f863120d5ef53",
@@ -246,7 +265,8 @@
     "github.com/binx-packages/queue-redis": {
       "v0.1.0": "2026-12-29 188e9e673c871479a7b5042843c95afcdc0d1bed",
       "v0.2.0": "2026-12-29 92bea3b51c8e3df74cf724786e834686a4ed55c0",
-      "v0.3.0": "2026-12-29 02f6347a371679b56b6c54f48f1188a61f3b6934"
+      "v0.3.0": "2026-12-29 02f6347a371679b56b6c54f48f1188a61f3b6934",
+      "v0.3.1": "2026-12-30 7e212fa483dcba1d91cb47cf3acc270dca3e1871"
     },
     "github.com/binx-packages/queue-sqs": {
       "v0.1.0": "2026-12-29 7ec2d00b7c7ddaba2b0b00fdc423ef326cb9d91f",
@@ -285,6 +305,9 @@
     },
     "github.com/binx-packages/sqs": {
       "v0.1.0": "2026-12-29 a41d7bf0749e87b99cc5b8507262d06cb80b5160"
+    },
+    "github.com/binx-packages/ssh": {
+      "v0.1.0": "2026-12-30 e9f875c7e1953add49fdf4f786fc9f954e616de7"
     },
     "github.com/binx-packages/tar": {
       "v0.1.0": "2026-12-29 ab8360fadc9124a0bc2ca7069c660482510240ba"
@@ -326,11 +349,14 @@
     },
     "github.com/binx-packages/webauthn": {
       "v0.1.0": "2026-12-29 6c84eec342dceff5650898109524fc71aa560d30",
-      "v0.2.0": "2026-12-29 4658e70a11b5b9bfe40124a042f758ca6a60c527"
+      "v0.2.0": "2026-12-29 4658e70a11b5b9bfe40124a042f758ca6a60c527",
+      "v0.2.1": "2026-12-30 4f88c2a31eab3ae30c1f9f2bac05afb2db410b7e"
     },
     "github.com/binx-packages/x509": {
       "v0.1.0": "2026-12-29 7c71ef32e842a64dd2e9f51f4a370955cc1b3f18",
-      "v0.2.0": "2026-12-29 5cbc7f871a2f2219facf847797e2b43edcf0a18f"
+      "v0.2.0": "2026-12-29 5cbc7f871a2f2219facf847797e2b43edcf0a18f",
+      "v0.2.1": "2026-12-30 a76bb29935dcedbac62d43f6d68e2661afd83fde",
+      "v0.2.2": "2026-12-30 ef39c5d765bee1aad196aabaff2a5aa00a2890aa"
     },
     "github.com/binx-packages/xml": {
       "v0.1.0": "2026-12-29 0ec2f9fcaf0967ac114f75903f1873f5d1b7f1a4"
