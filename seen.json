@@ -13,7 +13,8 @@
       "v0.1.0": "2026-12-29 ebf1a73b72fef3d5895de15df7ac3313c6f79894"
     },
     "github.com/binx-packages/bignum": {
-      "v0.1.0": "2026-12-29 7d0fa163a2a9b4355a976b8d16e121c284856e55"
+      "v0.1.0": "2026-12-29 7d0fa163a2a9b4355a976b8d16e121c284856e55",
+      "v0.1.1": "2027-01-02 bb034ed9d865684bc41bdbffe3d55b42612a43de"
     },
     "github.com/binx-packages/bio": {
       "v0.1.0": "2026-12-29 607de5dab8480190a424ea8f4f878a4e15fa8789"
@@ -45,7 +46,8 @@
     },
     "github.com/binx-packages/cobol": {
       "v0.1.0": "2026-12-29 4f6a762949aa9e62bf0b29bd418ea09da120027d",
-      "v0.1.1": "2027-01-01 1999691c5de6178523c80f2524c3324de2bd0ec1"
+      "v0.1.1": "2027-01-01 1999691c5de6178523c80f2524c3324de2bd0ec1",
+      "v0.1.2": "2027-01-02 fc619c0e69e190078fb0bdc22fa69465e2db6d86"
     },
     "github.com/binx-packages/collections": {
       "v0.1.0": "2026-12-29 aa148be91fc2e55fcb18125d98495be43bc83b71"
@@ -55,20 +57,24 @@
       "v0.1.1": "2027-01-01 39ff789d40f4fac617e34721cc54f8818525b0dd"
     },
     "github.com/binx-packages/cron": {
-      "v0.1.0": "2026-12-29 cb76499f5bcf7cc6ba0d4aa896fce04c60c3256d"
+      "v0.1.0": "2026-12-29 cb76499f5bcf7cc6ba0d4aa896fce04c60c3256d",
+      "v0.1.1": "2027-01-02 b825658557bbf35dddeea1654182914c2b7f92e7"
     },
     "github.com/binx-packages/csv": {
       "v0.1.0": "2026-12-29 cd3767e2d8e38e7aea39f39c27bdc6d7e8e81cd4",
-      "v0.1.1": "2026-12-31 a5e1d69e8507108fbcee799aa1dbadc713f8f4ac"
+      "v0.1.1": "2026-12-31 a5e1d69e8507108fbcee799aa1dbadc713f8f4ac",
+      "v0.1.2": "2027-01-02 db9878ab8b37628b2acea3f4643b83510e92dbb3"
     },
     "github.com/binx-packages/diff": {
       "v0.1.0": "2026-12-29 effe446704396511cff5204afc944cbb7f4f320b",
       "v0.1.1": "2026-12-29 9cb4526bdf81337b204f206bce66725169abb001",
-      "v0.2.0": "2026-12-29 cf954cb2f35df449a2f81baa35e1aaf23c2bf845"
+      "v0.2.0": "2026-12-29 cf954cb2f35df449a2f81baa35e1aaf23c2bf845",
+      "v0.2.1": "2027-01-02 463316f7e4ee5437e2413846ac2afc302dcd0588"
     },
     "github.com/binx-packages/dns": {
       "v0.1.0": "2026-12-29 2f0b44b01cde9c73a08a781252a3c41fc69a22c9",
-      "v0.2.0": "2026-12-29 fe5ef69b5d0c742473d01d477830fa55a8396574"
+      "v0.2.0": "2026-12-29 fe5ef69b5d0c742473d01d477830fa55a8396574",
+      "v0.2.1": "2027-01-02 309da49c4aa27341ef8c44283667857c99120bcd"
     },
     "github.com/binx-packages/docker": {
       "v0.1.0": "2026-12-30 8d781c1788e38218bfa125b2952849730aee334a",
@@ -96,7 +102,8 @@
       "v0.1.0": "2026-12-29 40b47860e6a50f697a0906b79c46ca45287bd9c6"
     },
     "github.com/binx-packages/graph": {
-      "v0.1.0": "2026-12-29 11789be45b7b816f29237b1fe72ccf5273919d9c"
+      "v0.1.0": "2026-12-29 11789be45b7b816f29237b1fe72ccf5273919d9c",
+      "v0.1.1": "2027-01-02 6ce9dadbc6e7885d5da6e7926ee68eb97baa0f9d"
     },
     "github.com/binx-packages/grpc": {
       "v0.1.0": "2026-12-29 3b720b7c2fbb0cd5d33ed83318e2849592aba174",
@@ -104,14 +111,17 @@
       "v0.2.0": "2026-12-29 59ba0ca0664b054372b6516704741c9447f74893",
       "v0.2.1": "2026-12-31 4799884ed6a370658e2dce94fca227be2dbbd4e1",
       "v0.3.0": "2026-12-31 8c02612e4cfea8ca5eae0c717e3d1bf8236ba0ac",
-      "v0.3.1": "2026-12-31 5337bdd13ebf9ed5ea1832f0fdb07e482a4498d5"
+      "v0.3.1": "2026-12-31 5337bdd13ebf9ed5ea1832f0fdb07e482a4498d5",
+      "v0.3.2": "2027-01-02 c366edb0c1da50a45874fe322cc6dd60f866ede8",
+      "v0.3.3": "2027-01-02 db371641ed47c6a3ba8698b3ff1531ea201e4389"
     },
     "github.com/binx-packages/hash": {
       "v0.1.0": "2026-12-29 629921c55475f990fd6a0826b09329a757013835"
     },
     "github.com/binx-packages/hcl": {
       "v0.1.0": "2026-12-29 5638eca85e09a5e0cdeddbdfe836d51526ec55ba",
-      "v0.1.1": "2026-12-29 91e8500ff08812c6602e0ca5e10c7fa622bc18db"
+      "v0.1.1": "2026-12-29 91e8500ff08812c6602e0ca5e10c7fa622bc18db",
+      "v0.1.2": "2027-01-02 93c6364fec855c439fa4ddc30389c7d62801eb12"
     },
     "github.com/binx-packages/html": {
       "v0.1.0": "2026-12-29 afc69255e45fc3fd7cef5549d274538b1cd2aa44",
@@ -124,7 +134,8 @@
       "v0.1.0": "2026-12-29 4e77f5eac586e292106df7ac1ddc4d7854d19bca"
     },
     "github.com/binx-packages/idna": {
-      "v0.1.0": "2026-12-29 952b78b415365b0ca29e6982637c7118c0460bdb"
+      "v0.1.0": "2026-12-29 952b78b415365b0ca29e6982637c7118c0460bdb",
+      "v0.1.1": "2027-01-02 023a8c7bcc29d0c9706412a18bfd3861da8525cf"
     },
     "github.com/binx-packages/image": {
       "v0.1.0": "2026-12-29 bf66cb44a2ef4921012feb34b51e936a561ca371",
@@ -133,17 +144,20 @@
     "github.com/binx-packages/inflect": {
       "v0.1.0": "2026-12-29 9e578f6f7a2d7ef4d435e70465fde072028bf40f",
       "v0.2.0": "2026-12-29 65c038ec32fca9b18f183ac473228c27a42d0a40",
-      "v0.3.0": "2026-12-29 61069c35af6aa1e218b91feee6d766a37be97a25"
+      "v0.3.0": "2026-12-29 61069c35af6aa1e218b91feee6d766a37be97a25",
+      "v0.3.1": "2027-01-02 c5dd210dfd372edc662cf7a58f21b4e0b265b81e"
     },
     "github.com/binx-packages/ini": {
       "v0.1.0": "2026-12-29 62b825242cebf632077ce4144311c972b81eceae",
-      "v0.1.1": "2026-12-29 70e7a923d69f0762d78bacde471f000f85081729"
+      "v0.1.1": "2026-12-29 70e7a923d69f0762d78bacde471f000f85081729",
+      "v0.1.2": "2027-01-02 b6839c421ad8e9877e09df6a4c457ab6b20f99ca"
     },
     "github.com/binx-packages/ip": {
       "v0.1.0": "2026-12-29 fa6483163891aeeb8bf3a49c15b942b345d950ff"
     },
     "github.com/binx-packages/jmespath": {
-      "v0.1.0": "2026-12-29 b4b919e1723cc05a2300e991b6a61a53f0135830"
+      "v0.1.0": "2026-12-29 b4b919e1723cc05a2300e991b6a61a53f0135830",
+      "v0.1.1": "2027-01-02 f6fcf39d591dcb43ed374c35e6114b1a7c2ffbfc"
     },
     "github.com/binx-packages/jsonpatch": {
       "v0.1.0": "2026-12-29 1d8f1b8cd3639dccfbd6109fd56250df7163e065"
@@ -151,7 +165,8 @@
     "github.com/binx-packages/jsonschema": {
       "v0.1.0": "2026-12-29 99890d68282f12b2ae15b51d5971875eda5b5060",
       "v0.2.0": "2026-12-29 1a42bae5e7b13efb4c476d98f746621981362aa4",
-      "v0.2.1": "2027-01-01 b5a8d1cbf0c24f15a7cc69e36a84d9e804212cc7"
+      "v0.2.1": "2027-01-01 b5a8d1cbf0c24f15a7cc69e36a84d9e804212cc7",
+      "v0.2.2": "2027-01-02 167416c9049cd28389fd6ee61a0916e861714c98"
     },
     "github.com/binx-packages/jsonvalue": {
       "v0.1.0": "2026-12-29 faea7a9b4c3ba4c8e18ce19481e0294216ea0d31"
@@ -177,18 +192,21 @@
       "v0.1.1": "2026-12-30 904bd096dddb82ac91b7cc6c8b986a0dbc77dd3b",
       "v0.1.2": "2026-12-31 9ada4f088a6d13cff0fee200e27e13b6e49ec4b8",
       "v0.1.3": "2026-12-31 e2f77c14a50ba58a650946cc4db6e24a4dd94ad1",
-      "v0.1.4": "2027-01-01 6b4b427d0d34b5f6a4ecb0786dd63f5c4d83dc23"
+      "v0.1.4": "2027-01-01 6b4b427d0d34b5f6a4ecb0786dd63f5c4d83dc23",
+      "v0.1.5": "2027-01-02 24eb681b447a86fde36269be92ccfe15cf67889b"
     },
     "github.com/binx-packages/ldap": {
       "v0.1.0": "2026-12-31 9a21cc00d1e64743c5ed719d6a167c2e92ad0231"
     },
     "github.com/binx-packages/limit": {
       "v0.1.0": "2026-12-29 33a09a2769e593ed5d355d6711dd47e6c1a02eb0",
-      "v0.1.1": "2027-01-01 ea0471e218fe1754340f9080442a7f38204cdb11"
+      "v0.1.1": "2027-01-01 ea0471e218fe1754340f9080442a7f38204cdb11",
+      "v0.1.2": "2027-01-02 d10e62c203849ae02b34471cf2cde2e069e9da8b"
     },
     "github.com/binx-packages/log": {
       "v0.1.0": "2026-12-29 07d3dfe9833d185b8dc1ea9ca29b577d10dca46a",
-      "v0.2.0": "2026-12-29 ad4891aa5f02e34b66b60d4d17d5a76fd8471fe0"
+      "v0.2.0": "2026-12-29 ad4891aa5f02e34b66b60d4d17d5a76fd8471fe0",
+      "v0.2.1": "2027-01-02 16f6d0f63d75e2fd093e407fcafc9ccf1876495d"
     },
     "github.com/binx-packages/lz4": {
       "v0.1.0": "2026-12-29 ad8a29694d97f47cebd766f8f680767e0bacda6b"
@@ -201,11 +219,14 @@
       "v0.3.2": "2026-12-31 c0cd2f1c37cf42615776e629f2d63d2cf9475725",
       "v0.3.3": "2026-12-31 ab5d60d0618c6c3e46e4f47f7e7f5089f748fc83",
       "v0.3.4": "2027-01-01 c884495f058e7a7a8ce6862be43e1df381226d2b",
-      "v0.3.5": "2027-01-01 dfa84880da4b7d311f08c8aeaa6092afb9ed8a09"
+      "v0.3.5": "2027-01-01 dfa84880da4b7d311f08c8aeaa6092afb9ed8a09",
+      "v0.3.6": "2027-01-02 b279f42ad7fdfc729f79703e785404efc8369884",
+      "v0.3.7": "2027-01-02 160364c19ed0765b3621e55e00c01c8313a74524"
     },
     "github.com/binx-packages/markdown": {
       "v0.1.0": "2026-12-29 fd25bbceeb38734f0feed3b20c1e7f12009eac0a",
-      "v0.2.0": "2026-12-29 06fca4ee0a84e897e9b8ccd10069b175545ca738"
+      "v0.2.0": "2026-12-29 06fca4ee0a84e897e9b8ccd10069b175545ca738",
+      "v0.2.1": "2027-01-02 af88941570932543272ea58fb1faa041eb25cbed"
     },
     "github.com/binx-packages/matrix": {
       "v0.1.0": "2026-12-29 413c5a26f991931fe4534a1f08ca4305e5fe010c"
@@ -214,7 +235,9 @@
       "v0.1.0": "2026-12-29 a02cbc59e79d9fb285913c70062aa081ab820a22",
       "v0.1.1": "2026-12-29 336eef2c4bea4e6c095b8ac62855a177367e1f16",
       "v0.2.0": "2026-12-29 8016091bd457151c79add0a3e78ba33b3742c9b2",
-      "v0.2.1": "2026-12-31 42a649e575e553b389bfa5ed6a68c6183ea27ab6"
+      "v0.2.1": "2026-12-31 42a649e575e553b389bfa5ed6a68c6183ea27ab6",
+      "v0.2.2": "2027-01-02 e3a8bedba62aa6eb9937892f7560217e0231748c",
+      "v0.2.3": "2027-01-02 260df22cdd126d7749b8cbfd8e05ebbe9d0bf563"
     },
     "github.com/binx-packages/mime": {
       "v0.1.0": "2026-12-29 d376be57ed7ed28728ee4258b5a15f268319db45",
@@ -225,7 +248,8 @@
       "v0.1.1": "2026-12-31 98f5d278004b4a43e49b1080a5da2a6c064dd9f9",
       "v0.1.2": "2026-12-31 354f524e27bf67dee3e7fe768527f6ffd15500a8",
       "v0.1.3": "2026-12-31 5b1e3695c5577951e12702402b493a57e78649af",
-      "v0.1.4": "2027-01-01 713bf96abbf9907dca289906513a8e831c538e35"
+      "v0.1.4": "2027-01-01 713bf96abbf9907dca289906513a8e831c538e35",
+      "v0.1.5": "2027-01-02 2a05b8b4e36749d0bf5cc70702b93185a5bab0dd"
     },
     "github.com/binx-packages/msgpack": {
       "v0.1.0": "2026-12-29 048cd8f7d94fc2c4389ea069d321855989d8e35c",
@@ -235,7 +259,8 @@
       "v0.1.0": "2026-12-29 869e629f46c9990913349b2605990f5fe370b3ac",
       "v0.1.1": "2026-12-29 bc94ec9923e48a13af5973944b9c65c1cef94fb3",
       "v0.2.0": "2026-12-29 02b4faf9a0def629bd595cca6cfd663795d57e1b",
-      "v0.2.1": "2026-12-29 5e9a5c1c6fa75e0449a945a7564032d9cc599043"
+      "v0.2.1": "2026-12-29 5e9a5c1c6fa75e0449a945a7564032d9cc599043",
+      "v0.3.0": "2027-01-02 45630244a3d36d470300f66729632abe65a329ab"
     },
     "github.com/binx-packages/nats": {
       "v0.1.0": "2026-12-29 b8507359c7996cc1f009dd8f6dd9f0e27eeedd24",
@@ -270,14 +295,17 @@
       "v0.1.0": "2026-12-29 6732ea985c83643a803c261cf245e717c018dbb9"
     },
     "github.com/binx-packages/pdf": {
-      "v0.1.0": "2026-12-31 9f2b97bee22f3426f79e5c3b5cc2b25e1980aca8"
+      "v0.1.0": "2026-12-31 9f2b97bee22f3426f79e5c3b5cc2b25e1980aca8",
+      "v0.1.1": "2027-01-02 02da73af8b849408f0338226e7930a7ba7773fdf"
     },
     "github.com/binx-packages/postgres": {
       "v0.1.0": "2026-12-29 b363f2e0ffa725fb1b9febc384b8603c167165e4",
       "v0.1.1": "2026-12-29 0c52f117c41cfea20e044f6d6cd897b25bb09a48",
       "v0.2.0": "2026-12-29 4711463bcbc5af92e4c6c4d0c2bf50d5f947810b",
       "v0.2.1": "2026-12-29 981625476993f9c05761898f6985df18436b3392",
-      "v0.3.0": "2026-12-31 cb17cb8a01ad11a6ae609be0090baf83b52c8748"
+      "v0.3.0": "2026-12-31 cb17cb8a01ad11a6ae609be0090baf83b52c8748",
+      "v0.3.1": "2027-01-02 8756e9a385d42aeee5d2c949f6172224a09a8566",
+      "v0.4.0": "2027-01-02 39b64755f1cbeba367456d9b95dad8943f9591e4"
     },
     "github.com/binx-packages/proptest": {
       "v0.1.0": "2026-12-31 42ac30fdf6a258314da60611cd079723c3c139f8"
@@ -298,13 +326,16 @@
       "v0.3.2": "2026-12-30 6f6100a4cd91ae5a445be48b806b680b7932a1e1",
       "v0.3.3": "2026-12-31 6f6100a4cd91ae5a445be48b806b680b7932a1e1",
       "v0.3.4": "2026-12-31 b26e139925d1724cfa23773da80fdfdc13591b8c",
-      "v0.3.5": "2027-01-01 531886cf33d433be378b771e7021c93634725812"
+      "v0.3.5": "2027-01-01 531886cf33d433be378b771e7021c93634725812",
+      "v0.3.6": "2027-01-02 cf15e3812fe63d5f9fd7ce3bc9a9c67bd55b75b8",
+      "v0.3.7": "2027-01-02 e08a60ea4fe478535b00dc285989b8859a77f51e"
     },
     "github.com/binx-packages/queue-beanstalkd": {
       "v0.1.0": "2026-12-29 7c70ebe035b17e1aa0ee96e1eb740e26a9afea5d",
       "v0.2.0": "2026-12-29 7e6acc2231b1756a12bd2eab575015c33c379a4d",
       "v0.3.0": "2026-12-29 2782c578375a492952b9cbd143a9c0efc9a95e6a",
-      "v0.3.1": "2026-12-31 d0fabc456c77d55de21a80b3a1e85c454c05854e"
+      "v0.3.1": "2026-12-31 d0fabc456c77d55de21a80b3a1e85c454c05854e",
+      "v0.3.2": "2027-01-02 cd05405504bc6981a66f322491f21279425b2abb"
     },
     "github.com/binx-packages/queue-mysql": {
       "v0.1.0": "2026-12-29 e85bb929f0414530657be3dd2ba500d882c37761",
@@ -312,32 +343,38 @@
       "v0.2.0": "2026-12-29 4684352c9f24d374936a1212ed93f4dac2e45577",
       "v0.3.0": "2026-12-29 7b983fee448ed6aeae8d93f3aa3cf8e0d5cf1782",
       "v0.3.1": "2026-12-30 d951505f5ad7c52a7bc4ade51cb8a9d44b6d2289",
-      "v0.3.2": "2026-12-31 b3363cbbe81212009898122ae4641c6cbece34c9"
+      "v0.3.2": "2026-12-31 b3363cbbe81212009898122ae4641c6cbece34c9",
+      "v0.3.3": "2027-01-02 cf47aab821371f5af7856f86ad354bf4febb852b",
+      "v0.3.4": "2027-01-02 d02839ca26ad97d5a160efb630d79fb4d3322614"
     },
     "github.com/binx-packages/queue-nats": {
       "v0.1.0": "2026-12-29 bb81be77980ef8dc136cccf5592f863120d5ef53",
       "v0.2.0": "2026-12-29 14c8910965536b065346bf326bed69de3ca2d36b",
       "v0.3.0": "2026-12-29 2a56068e382ce5325e083d3fce29fede7916759f",
-      "v0.3.1": "2026-12-31 5fcb9c42a7e029a0d0671232aeff36f6820ca23f"
+      "v0.3.1": "2026-12-31 5fcb9c42a7e029a0d0671232aeff36f6820ca23f",
+      "v0.3.2": "2027-01-02 0fee6693fc1be551bd577f173807680e3e07cfe4"
     },
     "github.com/binx-packages/queue-rabbitmq": {
       "v0.1.0": "2026-12-29 745ba87d7faf0dabfd90955a0fb2032c3292b9a4",
       "v0.2.0": "2026-12-29 00b84ff068651a70472188c54e5e103101c1b805",
       "v0.3.0": "2026-12-29 ed6b2377834d91ec60c70dec1e7238a80ccd826e",
-      "v0.3.1": "2026-12-31 c70854fe67b52b649130df57d18f1aa564916dae"
+      "v0.3.1": "2026-12-31 c70854fe67b52b649130df57d18f1aa564916dae",
+      "v0.3.2": "2027-01-02 faa7ad5da423aadf86f16962f4b10636b2a28d26"
     },
     "github.com/binx-packages/queue-redis": {
       "v0.1.0": "2026-12-29 188e9e673c871479a7b5042843c95afcdc0d1bed",
       "v0.2.0": "2026-12-29 92bea3b51c8e3df74cf724786e834686a4ed55c0",
       "v0.3.0": "2026-12-29 02f6347a371679b56b6c54f48f1188a61f3b6934",
       "v0.3.1": "2026-12-30 7e212fa483dcba1d91cb47cf3acc270dca3e1871",
-      "v0.3.2": "2026-12-31 593d38f2896630b386177c1980babbde85a80dd4"
+      "v0.3.2": "2026-12-31 593d38f2896630b386177c1980babbde85a80dd4",
+      "v0.3.3": "2027-01-02 e891aef5f46d72546807bac7da1453b59131b697"
     },
     "github.com/binx-packages/queue-sqs": {
       "v0.1.0": "2026-12-29 7ec2d00b7c7ddaba2b0b00fdc423ef326cb9d91f",
       "v0.2.0": "2026-12-29 41ed658d770a19ae9116e992f2c5d66fe91b5955",
       "v0.3.0": "2026-12-29 94fccb63b4fd824f2ad54ce636b4891b6bda9b54",
-      "v0.3.1": "2026-12-31 555de828e9d61deb30e9ed2f97266a241a6c4572"
+      "v0.3.1": "2026-12-31 555de828e9d61deb30e9ed2f97266a241a6c4572",
+      "v0.3.2": "2027-01-02 cc8fc7cf5fba4ef1b8cb4c3e9054d10009474a16"
     },
     "github.com/binx-packages/quic": {
       "v0.1.0": "2026-12-31 1b4eb8f0c32e1438293640ed3689b01a8ca55aa5"
@@ -367,7 +404,8 @@
     },
     "github.com/binx-packages/search": {
       "v0.1.0": "2026-12-29 c787ae7a9a385b91a1813144e674697171331d30",
-      "v0.1.1": "2026-12-29 19b6ab66ce97e4e8ac1dc20083f1a464ec967914"
+      "v0.1.1": "2026-12-29 19b6ab66ce97e4e8ac1dc20083f1a464ec967914",
+      "v0.1.2": "2027-01-02 9ba7cd00b1326bbe3732623d8b6c76b0eb83e5ac"
     },
     "github.com/binx-packages/semver": {
       "v0.1.0": "2026-12-29 52978a6415e9d2450a6be61c07d5965ab73a20f9",
@@ -378,7 +416,8 @@
     },
     "github.com/binx-packages/sqlserver": {
       "v0.1.0": "2027-01-01 a684e80bc54eb121c8bc3c8175df73e95ecfebd9",
-      "v0.1.1": "2027-01-01 063f941ce8dafe8e09dd0f50d35e2db80dce082d"
+      "v0.1.1": "2027-01-01 063f941ce8dafe8e09dd0f50d35e2db80dce082d",
+      "v0.1.2": "2027-01-02 fd53c716cc163da728a120c551d46fdd1886eedc"
     },
     "github.com/binx-packages/sqs": {
       "v0.1.0": "2026-12-29 a41d7bf0749e87b99cc5b8507262d06cb80b5160",
@@ -388,7 +427,8 @@
     "github.com/binx-packages/ssh": {
       "v0.1.0": "2026-12-30 e9f875c7e1953add49fdf4f786fc9f954e616de7",
       "v0.1.1": "2026-12-31 c078126febfce2444a69c9a35512a6548ade122e",
-      "v0.1.2": "2027-01-01 0a2524bb2998be53e518c13fda1e49b9c300ff1e"
+      "v0.1.2": "2027-01-01 0a2524bb2998be53e518c13fda1e49b9c300ff1e",
+      "v0.1.3": "2027-01-02 b5bd95c300f7f896df118a8de2cfb55901b7e76b"
     },
     "github.com/binx-packages/tar": {
       "v0.1.0": "2026-12-29 ab8360fadc9124a0bc2ca7069c660482510240ba"
@@ -398,31 +438,37 @@
     },
     "github.com/binx-packages/template": {
       "v0.1.0": "2026-12-29 60ad98f41193d5f710a2f55581286b44b6b2fca6",
-      "v0.2.0": "2026-12-29 51853b357220f379c4898b8afd2bcf7da29776b8"
+      "v0.2.0": "2026-12-29 51853b357220f379c4898b8afd2bcf7da29776b8",
+      "v0.2.1": "2027-01-02 be416c84b1b357cf689284a0ff7636bc4d0cf3ec"
     },
     "github.com/binx-packages/terminal": {
       "v0.1.0": "2026-12-29 ef9178558e266a272e18d1fe041da4f8aaf34c5c",
       "v0.2.0": "2026-12-29 52e98810b0d71f797d4b348c2a57e34d9c0f450e",
       "v0.2.1": "2026-12-31 011003b92c787782c305e316745f4cf87edd1795",
       "v0.2.2": "2027-01-01 1ce0fa0b92e241699dbeacf68daa1e375b8b7ff4",
-      "v0.2.3": "2027-01-01 34b0a97acd9ee7a3cbe1d8dd2064add464a41db6"
+      "v0.2.3": "2027-01-01 34b0a97acd9ee7a3cbe1d8dd2064add464a41db6",
+      "v0.2.4": "2027-01-02 9720a161aacb63291a7c6b6fd64338454441ca0c"
     },
     "github.com/binx-packages/text": {
       "v0.1.0": "2026-12-29 c3a833c9f9ce89b432f951771ad502c6a52341cc",
-      "v0.1.1": "2026-12-29 757bb72f9f95add1ee5171785027eb221fdfd144"
+      "v0.1.1": "2026-12-29 757bb72f9f95add1ee5171785027eb221fdfd144",
+      "v0.1.2": "2027-01-02 e0a4b8835881e481f0baef3c51edd0e4e109b640"
     },
     "github.com/binx-packages/thrift": {
       "v0.1.0": "2026-12-31 2658bf249c2a998985e82234bd576f2da81d0944",
-      "v0.1.1": "2027-01-01 a8796cff094f9b1a62ab9cd2c1bf3274244e4a3b"
+      "v0.1.1": "2027-01-01 a8796cff094f9b1a62ab9cd2c1bf3274244e4a3b",
+      "v0.1.2": "2027-01-02 4e3adce16b52ffc47e3a17882f46fe00379ae0a5"
     },
     "github.com/binx-packages/throttle": {
       "v0.1.0": "2026-12-29 95066d3452a288e74ee623e01ec0d5b529242801",
-      "v0.1.1": "2027-01-01 26bbf9b7d4e36ff24ada329ac693fecfd5a2fb23"
+      "v0.1.1": "2027-01-01 26bbf9b7d4e36ff24ada329ac693fecfd5a2fb23",
+      "v0.1.2": "2027-01-02 cfda898803a3dc089befee7e9b0feb3ae6e1ccbf"
     },
     "github.com/binx-packages/toml": {
       "v0.1.0": "2026-12-29 f3817f52f2beec72f88ca621d80dbea9c3088254",
       "v0.2.0": "2026-12-29 4234587ebf7d73c220dc23dec17fa158d9e0f62c",
-      "v0.2.1": "2027-01-01 b8728ba266205f6cd852e488d21793abeab98958"
+      "v0.2.1": "2027-01-01 b8728ba266205f6cd852e488d21793abeab98958",
+      "v0.2.2": "2027-01-02 c1d3e0b7c9adbc5cfbca3c1894e8a4b255bc36f2"
     },
     "github.com/binx-packages/tzgeo": {
       "v0.1.0": "2026-12-29 30105cf32b4b31326a1de31f548be794c9c54edb",
@@ -433,7 +479,8 @@
     },
     "github.com/binx-packages/vault": {
       "v0.1.0": "2026-12-31 9a1def56bd15a42a5f0ff4a3890851558504b38d",
-      "v0.1.1": "2027-01-01 2f50af4aa8a0b1ddf0af08a658bea501a8640e3f"
+      "v0.1.1": "2027-01-01 2f50af4aa8a0b1ddf0af08a658bea501a8640e3f",
+      "v0.1.2": "2027-01-02 e40eafd866f0204189de3e114311495f83aacedf"
     },
     "github.com/binx-packages/watch": {
       "v0.1.0": "2026-12-29 8212f952166deae4270115ecfa40c19b4e8e0eca",
@@ -458,11 +505,13 @@
     "github.com/binx-packages/yaml": {
       "v0.1.0": "2026-12-29 fef22daf005c97c6e3ffad220e94226cf19a8c61",
       "v0.2.0": "2026-12-29 22e625fba8b08d2121facacc56e719dd09891438",
-      "v0.2.1": "2026-12-31 e6b68b9a07c8f6b5cc322d7a178e56ce70da0c78"
+      "v0.2.1": "2026-12-31 e6b68b9a07c8f6b5cc322d7a178e56ce70da0c78",
+      "v0.2.2": "2027-01-02 d155f136d1a039230b6f06679d72a8dd51e73868"
     },
     "github.com/binx-packages/zip": {
       "v0.1.0": "2026-12-29 540af3a88c61943d80c05086460230c3eb1761a1",
-      "v0.1.1": "2027-01-01 687c9894985ad2bac62e81ed0123f90a4b8ecf99"
+      "v0.1.1": "2027-01-01 687c9894985ad2bac62e81ed0123f90a4b8ecf99",
+      "v0.1.2": "2027-01-02 207f0959352bc30684dca9eeb41b530b5610b198"
     },
     "github.com/binx-packages/zstd": {
       "v0.1.0": "2026-12-29 a10162fb36a3f5e7aa7f229ec6ef0c624618db53"
